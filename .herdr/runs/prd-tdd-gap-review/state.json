@@ -1,0 +1,25 @@
+{
+  "task_id": "prd-tdd-gap-review",
+  "created_at": "2026-11-27T08:20:23Z",
+  "loops": {
+    "design_verify": 0,
+    "review": 0
+  },
+  "history": [
+    {
+      "role": "research",
+      "dispatched_at": "2026-11-27T08:20:23Z",
+      "prompt": "/Users/yong/Projects/gdtknight/agents-usage-mac/.herdr/runs/prd-tdd-gap-review/prompts/research.md"
+    },
+    {
+      "role": "research",
+      "dispatched_at": "2026-11-27T08:22:10Z",
+      "prompt": "/Users/yong/Projects/gdtknight/agents-usage-mac/.herdr/runs/prd-tdd-gap-review/prompts/research.md"
+    },
+    {
+      "role": "research",
+      "dispatched_at": "2026-11-27T08:23:27Z",
+      "prompt": "/Users/yong/Projects/gdtknight/agents-usage-mac/.herdr/runs/prd-tdd-gap-review/prompts/research.md"
+    }
+  ]
+}

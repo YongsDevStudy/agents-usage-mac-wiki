@@ -1,0 +1,48 @@
+{
+  "version": 2,
+  "runtime": "herdr-core",
+  "owned": true,
+  "profile": "shift-left",
+  "worker_mode": "batch",
+  "project_dir": "/Users/yong/Projects/gdtknight/agents-usage-mac",
+  "space_id": "sp766394ddeef036abffdc36c0040e4d86",
+  "space_name": "agents-usage-mac",
+  "created_at": "2026-11-27T08:17:46Z",
+  "panes": {
+    "main": {
+      "terminal_id": "t9",
+      "pane_id": "pc553877af879f4dd6ab3b7176817eb59",
+      "model": "claude-sonnet-5-5-high"
+    },
+    "research": {
+      "terminal_id": "t10",
+      "pane_id": "p86e498f1961f8590c9642abba9667cf5",
+      "model": "gemini-3.8-flash-high"
+    },
+    "design": {
+      "terminal_id": "t11",
+      "pane_id": "peb2c5f7e0f35ed2583231ef8e340b418",
+      "model": "claude-opus-5-5-high"
+    },
+    "design-verify": {
+      "terminal_id": "t12",
+      "pane_id": "pdf40e88877d23ad6fc4e9b94eb58c083",
+      "model": "gemini-4-neon-high"
+    },
+    "coding": {
+      "terminal_id": "t13",
+      "pane_id": "pfbfeee21de46b14f855d90350c5471f1",
+      "model": "gemini-3.8-flash-high"
+    },
+    "review-arch": {
+      "terminal_id": "t14",
+      "pane_id": "p44894a8f905348a066c4389e60364ddf",
+      "model": "claude-sonnet-5-5-high"
+    },
+    "review-bugs": {
+      "terminal_id": "t15",
+      "pane_id": "pb7ae3a189c45cecdbb08c12609682719",
+      "model": "gemini-4-neon-high"
+    }
+  }
+}
